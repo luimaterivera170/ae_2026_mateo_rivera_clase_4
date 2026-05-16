@@ -1,28 +1,18 @@
-data class Student(
-    val id: Long,
-    val name: String,
-    val email: String,
-    val grade: Int,
-    val isActive: Boolean
-)
-
 fun main() {
-    val jorge = Student(
-        id = 1,
-        name = "Jorge",
-        email = "jorge@puce.com",
-        grade = 8,
-        isActive = true
-    )
+    // estructura del commit clase_4 {{valor incremental}}
 
-    val ana = Student(
-        id = 2,
-        name = "Ana",
-        email = "ana@puce.com",
-        grade = 10,
-        isActive = true
-    )
+    val studentName: String = "Jean Mora"
+    val grade: Int = 85
 
-    println(jorge)
-    println(ana)
+    // Evaluación directa con if (forma 1)
+    if (grade >= 70) {
+        println("$studentName: Aprobado")
+    } else {
+        println("$studentName: Reprobado")
+    }
+
+    // Evaluación como expresión (forma 2 - más profesional en Kotlin)
+    val result: String = if (grade >= 70) "Aprobado" else "Reprobado"
+
+    println("Resultado final: $result")
 }
